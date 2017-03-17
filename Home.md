@@ -1,1 +1,1 @@
-[PlurailtyRocks] -- Tickets für BarCamps und ähnliche Veranstaltungen
+PluralityRocks -- Tickets für BarCamps und ähnliche Veranstaltungen
