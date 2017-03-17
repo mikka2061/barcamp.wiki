@@ -1,4 +1,3 @@
-# Camp Checkliste 2017
 Eine ge-updatete (auch nichtneudeutsch als "aktualisiert" bekannt) Checkliste für Camp-Veranstalter, solche, die's werden wollen, und wen's sonst noch so interessiert...
 
 * **Accessibility**: Sind alle Teile des Camps für alle Menschen zugänglich? Das betrifft auch, und besonders, die Frage nach Rampen, entsprechend ausgerüstete Aufzüge, Toiletten, und so weiter. Wenn dem nicht so ist, muß es auf der Anmeldeseite im Web (welche auch nach Accessibility Standards designed sein sollte) vermerkt sein.
