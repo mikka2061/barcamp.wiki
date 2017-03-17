@@ -1,4 +1,3 @@
-# Camp Checkliste 2017
 Eine ge-updatete (auch nichtneudeutsch als "aktualisiert" bekannt) Checkliste für Camp-Veranstalter, solche, die's werden wollen, und wen's sonst noch so interessiert...
 
 ## Accessibility
