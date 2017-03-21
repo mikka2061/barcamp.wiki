@@ -9,6 +9,15 @@ Ist die Venue für Blinden- und andere Führungs- und Hilfstiere geeignet?
 
 Gibt es Gebärdensprache-Übersetzer?
 
+## Versicherung
+
+Unsexy aber für Events unerlässlich ist die Versicherung. Vor allem wenn ihr bei externen Partnern, zB Locationsponsor, veranstaltet: klärt die Versicherungsfrage ab. Hier vor allem, was passiert wenn Gegenstände beim Sponsor kaputt gehen oder etwas geklaut wird? Außerdem sollten die Gäste abgesichert sein. Wenn Teilnehmern etwas passiert und ihr nicht versichert seid, ärgert ihr euch jahrelang. 
+
+## Budget
+
+Denkt dran ein Budgetplan zu erstellen. Welche kosten treten auf? Auch wenn die Location gesponsert ist, kann es sein das Kosten z.B. durch Personal oder Security auftauchen. Außerdem kostet Catering, die Versicherung, Putzteam am ende etc Geld. Wenn ihr eure Tickets via Eventbrite organisiert, denkt an Eventbrite Gebühren etc. 
+Plant auf jedenfalls etwas Puffer für unvorhergesehene Kosten ein.
+
 ## Sicherheit
 Sind Erste Hilfe Utensilien, gerne auch erweitert, und entsprechend geschulte Personen auf der Veranstaltung? Wissen die Personen, wo der Koffer ist? Entsprechendes Feld bei der Anmeldung, "ich bin geschulter Ersthelfer."
 
