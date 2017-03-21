@@ -1,0 +1,1 @@
+Editieren sollte Jeder können, der auch einen Account auf GitHub hat. Wenn nicht, bitte bei mir melden.
