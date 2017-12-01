@@ -3,7 +3,7 @@ Eine ge-updatete (auch nichtneudeutsch als "aktualisiert" bekannt) Checkliste f�
 ## Accessibility
 Sind alle Teile des Camps für alle Menschen zugänglich? Das betrifft auch, und besonders, die Frage nach Rampen, entsprechend ausgerüstete Aufzüge, Toiletten, und so weiter. Wenn dem nicht so ist, muß es auf der Anmeldeseite im Web (welche auch nach Accessibility Standards designed sein sollte) vermerkt sein.
 
-Stellen sich Orga-Mitmacher oder Besucher als Helfer zur Verfügung? Entsprechendes Feld zur Eingabe bei der Anmeldung ("benötige" und "biete").
+Stellen sich Orga-Mitmacher oder Besucher als Accessibility-Helfer zur Verfügung? Entsprechendes Feld zur Eingabe bei der Anmeldung ("benötige" und "biete").
 
 Ist die Venue für Blinden- und andere Führungs- und Hilfstiere geeignet? 
 
@@ -11,7 +11,7 @@ Gibt es Gebärdensprache-Übersetzer?
 
 ## Versicherung
 
-Unsexy aber für Events unerlässlich ist die Versicherung. Vor allem wenn ihr bei externen Partnern, zB Locationsponsor, veranstaltet: klärt die Versicherungsfrage ab. Hier vor allem, was passiert wenn Gegenstände beim Sponsor kaputt gehen oder etwas geklaut wird? Außerdem sollten die Gäste abgesichert sein. Wenn Teilnehmern etwas passiert und ihr nicht versichert seid, ärgert ihr euch jahrelang. 
+Unsexy aber für Events unerlässlich ist die Versicherung. Vor allem wenn ihr bei externen Partnern, zB Locationsponsor, veranstaltet: klärt die Versicherungsfrage ab. Wenn etwas passiert, wenn Gegenstände beim Sponsor kaputt gehen, oder etwas geklaut wird? **Außerdem sollten die Gäste abgesichert sein**. Wenn Teilnehmern etwas passiert und ihr nicht versichert seid, ärgert ihr euch jahrelang. 
 
 ## Budget
 
